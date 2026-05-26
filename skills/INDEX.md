@@ -37,6 +37,9 @@ Single navigation surface. Coordinator reads this once at engagement start to pi
 | [`infrastructure`](infrastructure/SKILL.md) | Port scanning, DNS, SMB/NetBIOS, MITM, IPv6, ICS, hardware/embedded, UPnP/IoT | Non-HTTP services in scope |
 | [`system`](system/SKILL.md) | Active Directory, privilege escalation (Linux + Windows), exploit dev | Foothold + need privesc, or AD environment |
 | [`cloud-containers`](cloud-containers/SKILL.md) | AWS, Azure, GCP, Docker, Kubernetes | Cloud or container target |
+| [`tunneling`](tunneling/SKILL.md) | Internal network pivoting — FRP, Chisel, Ligolo-ng, SSH, ReGeorg, DNS tunnel | Need to route traffic into segmented internal network |
+| [`evasion`](evasion/SKILL.md) | AV/EDR bypass — AMSI, ETW, API unhooking, process injection, AppLocker, LOLBins | Defender controls blocking execution or detection |
+| [`exchange-sharepoint`](exchange-sharepoint/SKILL.md) | Exchange/SharePoint attacks — ProxyLogon/Shell/Token, mailbox access, file exfil | Microsoft collaboration infra in scope |
 
 ## Specialized
 
